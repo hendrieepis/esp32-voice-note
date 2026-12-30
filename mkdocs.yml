@@ -1,0 +1,24 @@
+site_name: Kipas yang Paham Voice Note
+site_url: https://hendrieepis.github.io/esp32-voice-note/
+site_description: Tutorial menyuruh kipas dengan voice note Telegram. AI mengubah suaranya jadi tulisan, ESP32-C6 menjalankannya, tanpa mikrofon di alat
+repo_url: https://github.com/hendrieepis/esp32-voice-note
+edit_uri: ""
+theme:
+  name: readthedocs
+  locale: id
+  highlightjs: true
+  navigation_depth: 3
+extra_css: [gaya.css]
+markdown_extensions: [admonition, attr_list, md_in_html]
+validation:
+  anchors: warn
+nav:
+  - Kenapa perlu: index.md
+  - Yang disiapkan: persiapan.md
+  - Langkah demi langkah: langkah.md
+  - Cara kerjanya: cara-kerja.md
+  - Bedah kode server: kode-server.md
+  - Bedah kode alat: kode-alat.md
+  - Tantangan: tantangan.md
+  - Kalau ada masalah: masalah.md
+  - Catatan: catatan.md

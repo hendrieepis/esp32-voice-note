@@ -1,14 +1,22 @@
 # Kipas yang paham voice note: ESP32-C6 + Telegram + AI
 
-Kirim voice note ke bot, misalnya "nyalain kipasnya dong". Server mengubah suaranya jadi tulisan, bot membalas apa yang didengar, lalu kipasnya menurut.
+![Tinggal ngomong, kipas nurut](docs/gambar/voice-note.png)
 
-Program di ESP32 sama persis dengan [episode 4](https://github.com/hendrieepis/esp32-jadwal-kalimat). Yang berubah cuma `server/Kode.gs`.
+Kirim voice note ke bot, misalnya "nyalain kipasnya dong". Server mengubah suaranya jadi tulisan, bot membalas apa yang didengar, lalu kipasnya menurut. ESP32 tidak perlu mikrofon.
 
-## Dari episode 4
+**Tutorial lengkap: https://hendrieepis.github.io/esp32-voice-note/**
+
+![Blok diagram cara kerja](docs/gambar/alur.svg)
+
+## Cara singkat
+
+**Sudah punya [episode 4](https://github.com/hendrieepis/esp32-jadwal-kalimat)?** Program di alatnya sama persis, jadi cukup servernya:
 
 1. Ganti isi `Code.gs` dengan `server/Kode.gs`.
 2. **Deploy**, **Manage deployments**, pensil, **New version**. Alamat dan kartunya tetap.
 3. Kirim voice note ke bot kalian, paling lama 30 detik.
+
+**Baru mulai di sini?** Ikuti [langkah demi langkah](https://hendrieepis.github.io/esp32-voice-note/langkah/).
 
 Jadwal cuma bisa disetujui lewat tombol atau ketikan "ya", karena "ya" yang diucapkan sering salah dengar.
 
@@ -21,4 +29,4 @@ node uji/uji_server.mjs                              # tanpa internet, tanpa kun
 DEEPSEEK_API_KEY=... node uji/uji_kalimat.mjs        # 39 kalimat, masing-masing 5 kali
 ```
 
-Lisensi: [MIT](LICENSE).
+Bagian dari seri ESP32 + AI. Lisensi: [MIT](LICENSE).
