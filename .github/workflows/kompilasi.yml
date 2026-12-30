@@ -1,0 +1,18 @@
+name: Kompilasi
+on: [push, pull_request, workflow_dispatch]
+jobs:
+  kompilasi:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install platformio
+      # Kartu dan password asli tidak ada di repo, jadi dipakai isi contohnya.
+      - run: cp include/secrets.example.h include/secrets.h
+      - run: pio run -e c6 || pio run -e c6
+      - name: Uji server
+        run: node uji/uji_server.mjs
+      - name: Uji hitungan jadwal
+        run: g++ -std=c++17 -Wall -I include -I .pio/libdeps/c6/ArduinoJson/src uji/uji.cpp -o /tmp/uji && /tmp/uji
