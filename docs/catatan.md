@@ -32,4 +32,4 @@
 - [Dokumentasi DeepSeek](https://api-docs.deepseek.com/)
 - [Web app di Apps Script](https://developers.google.com/apps-script/guides/web)
 
-Ini lanjutan dari [episode 4, jadwal kalimat bebas](https://hendrieepis.github.io/esp32-jadwal-kalimat/).
+Videonya: [episode 5 seri ESP32 + AI](https://youtu.be/bVlG7jY3OrY). Ini lanjutan dari [episode 4, jadwal kalimat bebas](https://hendrieepis.github.io/esp32-jadwal-kalimat/).
