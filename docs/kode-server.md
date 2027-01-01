@@ -2,7 +2,7 @@
 
 Semuanya ada di satu file, `server/Kode.gs`. Halaman ini membahas yang **baru** untuk voice note, berurutan sesuai perjalanannya.
 
-Bagian lama, seperti aturan untuk AI dan penyaring jawabannya, sudah dibedah di [episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-server/).
+Bagian lama, seperti aturan untuk AI dan penyaring jawabannya, sudah dibedah di [episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-server/).
 
 ## 1. Suara boleh masuk
 

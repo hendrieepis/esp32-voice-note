@@ -33,7 +33,7 @@ Buka **Monitor** di PlatformIO dulu. Hampir semua jawabannya ada di sana.
 | Jawabannya | Yang dilakukan |
 |---|---|
 | "Paling lama 12 jam sekali menyala. Jadwal tidak diubah." | pendekkan jadwalnya |
-| "Baru bisa jadwal yang berulang tiap minggu. Jadwal tidak diubah." | kalimatnya cuma untuk sekali, misalnya "besok". Itu [tantangan di episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/tantangan/#3-besok-jam-7-nyalain) |
+| "Baru bisa jadwal yang berulang tiap minggu. Jadwal tidak diubah." | kalimatnya cuma untuk sekali, misalnya "besok". Itu [tantangan di episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/tantangan/#3-besok-jam-7-nyalain) |
 | "Maaf, tidak paham. Kipas tidak diubah." | sebutkan jam mulainya. Tanpa jam mulai, jadwalnya sengaja ditolak |
 | Kalimat jadwal selalu dijawab "tidak paham" | servernya masih versi lama. **Deploy**, **Manage deployments**, pensil, **New version** |
 | "Jatah hari ini habis." | tunggu besok, atau naikkan `JATAH_HARIAN` lalu terbitkan versi baru |

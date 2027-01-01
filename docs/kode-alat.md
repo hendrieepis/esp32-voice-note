@@ -1,6 +1,6 @@
 # Kode alat: tidak ada yang berubah
 
-Program di ESP32-C6 sama persis dengan episode 4. Halaman ini menjelaskan **kenapa bisa begitu**. Mau membedah semuanya, dari jadwal sampai relay? Bacalah [bedah kode alat di episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/).
+Program di ESP32-C6 sama persis dengan episode 5. Halaman ini menjelaskan **kenapa bisa begitu**. Mau membedah semuanya, dari jadwal sampai relay? Bacalah [bedah kode alat di episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/).
 
 | File | Isinya |
 |---|---|

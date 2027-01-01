@@ -12,7 +12,7 @@ Relay berbunyi klik, dan kipasnya menyala.
 
 ## Masalahnya: semuanya masih tulisan
 
-Di [episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/), kipasnya sudah paham kalimat bebas dan jadwal mingguan. Tapi servernya cuma mengerti tulisan. Kalau dikirimi voice note, pesannya dibuang.
+Di [episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/), kipasnya sudah paham kalimat bebas dan jadwal mingguan. Tapi servernya cuma mengerti tulisan. Kalau dikirimi voice note, pesannya dibuang.
 
 ## Cara yang sering dicoba
 
@@ -45,6 +45,6 @@ Penerjemahnya sudah ada sejak episode 1. **Yang baru cuma juru tulisnya.**
 
 !!! note "Kapan tidak perlu?"
 
-    Kalian lebih suka mengetik? Versi episode 4 sudah cukup. Di versi ini pun, mengetik tetap bisa.
+    Kalian lebih suka mengetik? Versi episode 5 sudah cukup. Di versi ini pun, mengetik tetap bisa.
 
 [Mulai dari yang disiapkan](persiapan.md){ .tombol }

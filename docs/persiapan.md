@@ -2,7 +2,7 @@
 
 | Barang | Keterangan |
 |---|---|
-| Papan relay ESP32-C6 | relay di pin 19 dan tombol BOOT di pin 9, sama seperti episode 1 sampai 4 |
+| Papan relay ESP32-C6 | relay di pin 19 dan tombol BOOT di pin 9, sama seperti episode 1 dan 3 sampai 5 |
 | Kabel USB data | kabel yang cuma untuk mengisi daya tidak bisa dipakai |
 | Akun Telegram di HP | untuk membuat bot dan merekam voice note, gratis |
 | Akun Google | untuk servernya, gratis |
@@ -19,8 +19,8 @@ Tipe ESP32 lain juga bisa, tapi `PIN_RELAY`, `PIN_TOMBOL`, dan isi `platformio.i
 | Keadaan kalian | Mulai dari |
 |---|---|
 | Baru mulai di episode ini | [langkah 1](langkah.md#1-ambil-programnya), kerjakan semuanya |
-| Alat episode 4 sudah jalan | [jalan pintas](langkah.md#jalan-pintas-dari-episode-4), cuma mengganti isi server. Alatnya tidak disentuh |
-| Alat episode 3 sudah jalan | [jalan pintas episode 4](https://hendrieepis.github.io/esp32-jadwal-kalimat/langkah/#jalan-pintas-dari-episode-3) dulu, lalu kembali ke sini |
+| Alat episode 5 sudah jalan | [jalan pintas](langkah.md#jalan-pintas-dari-episode-5), cuma mengganti isi server. Alatnya tidak disentuh |
+| Alat episode 4 sudah jalan | [jalan pintas episode 5](https://hendrieepis.github.io/esp32-jadwal-kalimat/langkah/#jalan-pintas-dari-episode-4) dulu, lalu kembali ke sini |
 
 ## Istilah yang akan muncul
 

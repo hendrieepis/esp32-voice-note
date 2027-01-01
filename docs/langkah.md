@@ -2,7 +2,7 @@
 
 Kerjakan berurutan. Tiap langkah ada tanda berhasilnya, jadi kalau macet, kalian tahu macetnya di mana.
 
-Alat episode 4 sudah jalan? Langsung ke [jalan pintas](#jalan-pintas-dari-episode-4).
+Alat episode 5 sudah jalan? Langsung ke [jalan pintas](#jalan-pintas-dari-episode-5).
 
 | Langkah | Hasilnya |
 |---|---|
@@ -235,7 +235,7 @@ Sekarang coba **ucapkan** "ya" lewat voice note. Botnya harus menjawab `Untuk se
 
 **Salah dengar?** Ulangi dengan HP lebih dekat ke mulut, dan pakai kalimat yang lebih panjang. "Tolong matiin kipasnya" lebih mudah dikenali daripada "matiin".
 
-## Jalan pintas dari episode 4
+## Jalan pintas dari episode 5
 
 Programnya di alat **tidak berubah**. Papannya tidak perlu disentuh, apalagi di-upload ulang.
 
