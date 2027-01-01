@@ -1,0 +1,14 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 700" font-family="Segoe UI, Roboto, Helvetica, Arial, sans-serif" role="img" aria-label="Voice note di Telegram diunduh server, diubah jadi tulisan oleh juru tulis, lalu lewat penerjemah yang sama dengan ketikan, dan sampai di ESP32-C6 sebagai perintah untuk relay">
+<defs><marker id="p" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="5" markerHeight="5" orient="auto-start-reverse"><path d="M0 0L10 5L0 10z" fill="#fff4dc"/></marker></defs>
+<rect width="1200" height="700" rx="28" fill="#1b2850"/>
+<rect x="30" y="30" width="1140" height="290" rx="24" fill="#26376b"/>
+<rect x="30" y="380" width="1140" height="290" rx="24" fill="#1f5a58" stroke="#52d3a2" stroke-width="3"/>
+<text x="60" y="78" font-size="28" font-weight="700" fill="#ffb238">Yang baru: suara jadi tulisan</text>
+<text x="60" y="428" font-size="28" font-weight="700" fill="#52d3a2">Yang lama: sama persis dengan ketikan</text>
+<g fill="#fff4dc"><rect x="60" y="120" width="310" height="160" rx="18"/><rect x="445" y="120" width="310" height="160" rx="18"/><rect x="60" y="470" width="310" height="160" rx="18"/><rect x="445" y="470" width="310" height="160" rx="18"/><rect x="830" y="470" width="310" height="160" rx="18"/></g>
+<rect x="830" y="120" width="310" height="160" rx="18" fill="#ffb238"/>
+<g text-anchor="middle" fill="#1c2b33" font-size="21">
+<text x="215" y="172" font-size="27" font-weight="700">1. Voice note</text><text x="215" y="212">direkam di HP,</text><text x="215" y="242">disimpan di Telegram</text><text x="600" y="172" font-size="27" font-weight="700">2. Server</text><text x="600" y="212">menukar nomor rekaman</text><text x="600" y="242">dengan filenya</text><text x="985" y="172" font-size="27" font-weight="700">3. Juru tulis (AI)</text><text x="985" y="212">mendengarkan,</text><text x="985" y="242">lalu menuliskannya</text><text x="985" y="522" font-size="27" font-weight="700">4. Penerjemah (AI)</text><text x="985" y="562">kalimat menjadi</text><text x="985" y="592">perintah</text><text x="600" y="522" font-size="27" font-weight="700">5. ESP32-C6</text><text x="600" y="562">memeriksa perintah,</text><text x="600" y="592">tanpa mikrofon</text><text x="215" y="522" font-size="27" font-weight="700">6. Relay</text><text x="215" y="562">klik,</text><text x="215" y="592">kipas menyala</text></g>
+<g fill="none" stroke="#fff4dc" stroke-width="5" marker-end="url(#p)"><path d="M376 200H437"/><path d="M761 200H822"/><path d="M985 286V462"/><path d="M824 550H763"/><path d="M439 550H378"/></g>
+<text x="965" y="358" text-anchor="end" font-size="22" font-weight="700" fill="#fff4dc">bot membalas "Aku dengar: ..."</text>
+</svg>

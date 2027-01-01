@@ -1,0 +1,216 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-voice-note/kode-alat/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Bedah kode alat - Kipas yang Paham Voice Note</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Bedah kode alat";
+        var mkdocs_page_input_path = "kode-alat.md";
+        var mkdocs_page_url = "/esp32-voice-note/kode-alat/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Paham Voice Note
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Bedah kode alat</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-alat-cuma-mengenal-perintah">1. Alat cuma mengenal perintah</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-kosong-berarti-lewati">2. "Kosong" berarti lewati</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-galatnya-juga-sudah-dikenal">3. Galatnya juga sudah dikenal</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-tetap-diperiksa-di-alat">4. Tetap diperiksa di alat</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#pelajarannya">Pelajarannya</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Paham Voice Note</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Bedah kode alat</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="kode-alat-tidak-ada-yang-berubah">Kode alat: tidak ada yang berubah</h1>
+<p>Program di ESP32-C6 sama persis dengan episode 5. Halaman ini menjelaskan <strong>kenapa bisa begitu</strong>. Mau membedah semuanya, dari jadwal sampai relay? Bacalah <a href="https://hendrieepis.github.io/esp32-jadwal-kalimat/kode-alat/">bedah kode alat di episode 5</a>.</p>
+<table>
+<thead>
+<tr>
+<th>File</th>
+<th>Isinya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>include/jadwal.h</code></td>
+<td>menyimpan dan menghitung jadwal</td>
+</tr>
+<tr>
+<td><code>include/perintah.h</code></td>
+<td>memeriksa jawaban dari server</td>
+</tr>
+<tr>
+<td><code>src/main.cpp</code></td>
+<td>Wi-Fi, relay, tombol, dan jam</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-alat-cuma-mengenal-perintah">1. Alat cuma mengenal perintah</h2>
+<p>Semua yang bisa dilakukan alat tertulis di <code>include/perintah.h</code>:</p>
+<pre><code class="language-cpp">enum Aksi { TOLAK, NYALA, MATI, CEK, JADWAL, KELAMAAN, SEKALI, YA, BATAL, LIHAT, HAPUS };
+</code></pre>
+<p>Tidak ada "suara" atau "ketikan" di situ. Dari mana pun asalnya, sampai di alat bentuknya salah satu dari daftar ini.</p>
+<h2 id="2-kosong-berarti-lewati">2. "Kosong" berarti lewati</h2>
+<pre><code class="language-cpp">    if (j[&quot;kosong&quot;] | false) continue;  // tidak ada pesan, tanya lagi
+</code></pre>
+<p>Baris ini dibuat untuk keadaan tidak ada pesan. Sekarang baris yang sama juga dipakai waktu server sudah menjawab sendiri, misalnya "Suaranya tidak terdengar".</p>
+<p>Ada untungnya lagi: jadwal yang sedang menunggu jawaban <strong>tidak hilang</strong>. Kalian telanjur mengucapkan "ya", disuruh menekan tombol, lalu tombolnya tetap berlaku.</p>
+<h2 id="3-galatnya-juga-sudah-dikenal">3. Galatnya juga sudah dikenal</h2>
+<pre><code class="language-cpp">    if (galat == &quot;jatah&quot;) balas = &quot;Jatah hari ini habis.&quot;;
+    else if (galat == &quot;saldo&quot;) balas = &quot;Saldo AI habis.&quot;;
+    else if (galat == &quot;ai&quot; || galat == &quot;sibuk&quot; || galat == &quot;kunci&quot;) balas = &quot;AI tidak menjawab. Kipas tidak diubah.&quot;;
+</code></pre>
+<p>Layanan suara memakai nama galat yang sama dengan penerjemahnya. Jadi alat sudah tahu harus menjawab apa.</p>
+<h2 id="4-tetap-diperiksa-di-alat">4. Tetap diperiksa di alat</h2>
+<pre><code class="language-cpp">      Perintah p = periksa(jawaban.c_str());  // tetap diperiksa lagi di alat
+</code></pre>
+<p>Servernya bertambah pintar, tapi alatnya tetap tidak percaya begitu saja. Batas 480 menit, 12 jam sekali jadwal, dan 6 rentang tetap berlaku untuk perintah lewat suara.</p>
+<h2 id="pelajarannya">Pelajarannya</h2>
+<p>Pisahkan <strong>yang sering berubah</strong> dari <strong>yang harus stabil</strong>.</p>
+<ul>
+<li>Cara memahami kalian sering berubah, jadi ditaruh di server. Menggantinya cukup menempel kode.</li>
+<li>Cara menyalakan relay jarang berubah, jadi ditaruh di alat. Alat yang sudah terpasang di plafon tidak perlu diturunkan.</li>
+</ul>
+<p><a class="tombol" href="../tantangan/">Coba tantangannya</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../kode-server/" class="btn btn-neutral float-left" title="Bedah kode server"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../tantangan/" class="btn btn-neutral float-right" title="Tantangan">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-voice-note" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../kode-server/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../tantangan/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

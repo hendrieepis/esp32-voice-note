@@ -1,0 +1,287 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-voice-note/cara-kerja/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Cara kerjanya - Kipas yang Paham Voice Note</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Cara kerjanya";
+        var mkdocs_page_input_path = "cara-kerja.md";
+        var mkdocs_page_url = "/esp32-voice-note/cara-kerja/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Paham Voice Note
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../langkah/">Langkah demi langkah</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Cara kerjanya</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#perjalanan-satu-voice-note">Perjalanan satu voice note</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#yang-diterima-alat-selalu-sama">Yang diterima alat selalu sama</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#kenapa-ada-aku-dengar">Kenapa ada "Aku dengar"?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#kalau-salah-dengar">Kalau salah dengar</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#kenapa-ya-tidak-boleh-diucapkan">Kenapa "ya" tidak boleh diucapkan?</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#berapa-biayanya">Berapa biayanya?</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-alat/">Bedah kode alat</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Paham Voice Note</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Cara kerjanya</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="cara-kerjanya">Cara kerjanya</h1>
+<h2 id="perjalanan-satu-voice-note">Perjalanan satu voice note</h2>
+<ol>
+<li>Kalian mengirim voice note. Rekamannya disimpan <strong>di Telegram</strong>.</li>
+<li>Alat bertanya ke server, "ada pesan untukku?", sambil menunjukkan kartunya.</li>
+<li>Server mengambil pesan dari Telegram. Isinya bukan suara, tapi <strong>nomor rekaman</strong> dan lamanya.</li>
+<li>Server memeriksa: pengirimnya pemilik alat? Tidak lebih dari 30 detik? Jatah hari ini masih ada?</li>
+<li>Nomornya ditukar dengan file rekamannya.</li>
+<li>File itu dikirim ke layanan suara DeepSeek, dan pulang sebagai tulisan.</li>
+<li>Bot membalas <code>Aku dengar: ...</code></li>
+<li>Tulisannya masuk ke penerjemah yang sama dengan pesan ketikan.</li>
+<li>Alat menerima perintah, misalnya <code>{"kipas":"nyala","menit":60}</code>.</li>
+</ol>
+<p>Mirip penitipan barang. Yang dibawa cuma nomornya, dan barangnya baru diambil kalau diperlukan.</p>
+<h2 id="yang-diterima-alat-selalu-sama">Yang diterima alat selalu sama</h2>
+<table>
+<thead>
+<tr>
+<th>Yang kalian kirim</th>
+<th>Yang diterima alat</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>ketikan "nyalain dong"</td>
+<td><code>{"kipas":"nyala","menit":60}</code></td>
+</tr>
+<tr>
+<td>voice note "nyalain dong"</td>
+<td><code>{"kipas":"nyala","menit":60}</code></td>
+</tr>
+</tbody>
+</table>
+<p>Alatnya tidak tahu bedanya. Karena itu program di ESP32-C6 tidak perlu diubah, dan tidak perlu mikrofon.</p>
+<p>Ini untungnya menaruh otaknya di server: mau tambah pintar, alatnya tidak perlu dibongkar.</p>
+<h2 id="kenapa-ada-aku-dengar">Kenapa ada "Aku dengar"?</h2>
+<p>Waktu mengetik, salah ketik kelihatan di layar. Waktu ngomong, tidak ada yang kelihatan. Kalau kipasnya salah menurut, kalian tidak tahu apakah AI salah <strong>dengar</strong> atau salah <strong>paham</strong>.</p>
+<p>Dengan baris itu, bedanya langsung jelas:</p>
+<table>
+<thead>
+<tr>
+<th>Baris "Aku dengar"</th>
+<th>Kipasnya</th>
+<th>Artinya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>benar</td>
+<td>benar</td>
+<td>beres</td>
+</tr>
+<tr>
+<td>salah</td>
+<td>salah</td>
+<td>salah dengar: ulangi, HP lebih dekat</td>
+</tr>
+<tr>
+<td>benar</td>
+<td>salah</td>
+<td>salah paham: perjelas kalimatnya</td>
+</tr>
+</tbody>
+</table>
+<h2 id="kalau-salah-dengar">Kalau salah dengar</h2>
+<p>Kami menguji 13 kalimat perintah, dengan suara buatan komputer dan bunyi kipas tiruan:</p>
+<table>
+<thead>
+<tr>
+<th>Keadaan</th>
+<th>Perintahnya benar</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Tanpa bunyi lain</td>
+<td>13 dari 13</td>
+</tr>
+<tr>
+<td>Kipas agak jauh</td>
+<td>13 dari 13</td>
+</tr>
+<tr>
+<td>Kipas keras, hampir sekeras suaranya</td>
+<td>10 dari 13</td>
+</tr>
+</tbody>
+</table>
+<p>Dua contoh yang meleset waktu kipasnya keras:</p>
+<table>
+<thead>
+<tr>
+<th>Diucapkan</th>
+<th>Terdengar</th>
+<th>Yang terjadi</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>matiin dong</td>
+<td>啊，电影呢？ (bahasa Mandarin)</td>
+<td>ditolak, karena tidak ada hubungannya dengan kipas</td>
+</tr>
+<tr>
+<td>malam Minggu gak usah</td>
+<td>malam <strong>itu</strong> enggak usah</td>
+<td>jadwalnya salah hari</td>
+</tr>
+</tbody>
+</table>
+<p>Yang kedua lebih berbahaya, karena kalimatnya tetap masuk akal. Untungnya jadwal selalu ditanyakan dulu. <strong>Baca harinya sebelum menekan ya.</strong></p>
+<h2 id="kenapa-ya-tidak-boleh-diucapkan">Kenapa "ya" tidak boleh diucapkan?</h2>
+<p>Katanya terlalu pendek. Di percobaan kami, "ya" yang diucapkan ditulis <code>Yeah</code>, dan waktu ada bunyi kipas hasilnya kosong.</p>
+<p>Padahal "ya" itu satu-satunya pagar sebelum jadwal dipakai. Jadi pagarnya tidak dititipkan ke suara: harus lewat <strong>tombol atau ketikan</strong>.</p>
+<p>Sebaliknya, "batal" boleh diucapkan. Kalau ternyata salah dengar, akibatnya cuma jadwal yang tidak jadi dipakai.</p>
+<h2 id="berapa-biayanya">Berapa biayanya?</h2>
+<p>Satu voice note memakai DeepSeek dua kali: sekali untuk suara, sekali untuk menerjemahkan.</p>
+<p>Untuk suaranya saja, 1.000 voice note yang masing-masing 5 detik biayanya kurang dari 0,20 dolar, dengan harga Desember 2026. Harganya bisa berubah, jadi cek di <a href="https://api-docs.deepseek.com/">situs DeepSeek</a>.</p>
+<p>Yang tidak memakai saldo sama sekali: voice note dari orang lain, dan yang lebih dari 30 detik.</p>
+<p><a class="tombol" href="../kode-server/">Bedah kode servernya</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../langkah/" class="btn btn-neutral float-left" title="Langkah demi langkah"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../kode-server/" class="btn btn-neutral float-right" title="Bedah kode server">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-voice-note" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../langkah/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../kode-server/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>

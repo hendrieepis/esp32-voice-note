@@ -1,0 +1,474 @@
+<!DOCTYPE html>
+<html class="writer-html5" lang="id" >
+<head>
+    <meta charset="utf-8" />
+    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" /><link rel="canonical" href="https://hendrieepis.github.io/esp32-voice-note/langkah/" />
+      <link rel="shortcut icon" href="../img/favicon.ico" />
+    <title>Langkah demi langkah - Kipas yang Paham Voice Note</title>
+    <link rel="stylesheet" href="../css/theme.css" />
+    <link rel="stylesheet" href="../css/theme_extra.css" />
+        <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/styles/github.min.css" />
+        <link href="../gaya.css" rel="stylesheet" />
+    
+      <script>
+        // Current page data
+        var mkdocs_page_name = "Langkah demi langkah";
+        var mkdocs_page_input_path = "langkah.md";
+        var mkdocs_page_url = "/esp32-voice-note/langkah/";
+      </script>
+    
+    <!--[if lt IE 9]>
+      <script src="../js/html5shiv.min.js"></script>
+    <![endif]-->
+      <script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.8.0/highlight.min.js"></script>
+      <script>hljs.highlightAll();</script> 
+</head>
+
+<body class="wy-body-for-nav" role="document">
+
+  <div class="wy-grid-for-nav">
+    <nav data-toggle="wy-nav-shift" class="wy-nav-side stickynav">
+    <div class="wy-side-scroll">
+      <div class="wy-side-nav-search">
+          <a href=".." class="icon icon-home"> Kipas yang Paham Voice Note
+        </a><div role="search">
+  <form id ="rtd-search-form" class="wy-form" action="../search.html" method="get">
+      <input type="text" name="q" placeholder="Telusuri dokumen" aria-label="Telusuri dokumen" title="Ketik istilah pencarian di sini" />
+  </form>
+</div>
+      </div>
+
+      <div class="wy-menu wy-menu-vertical" data-spy="affix" role="navigation" aria-label="Menu navigasi">
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="..">Kenapa perlu</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../persiapan/">Yang disiapkan</a>
+                </li>
+              </ul>
+              <ul class="current">
+                <li class="toctree-l1 current"><a class="reference internal current" href="#">Langkah demi langkah</a>
+    <ul class="current">
+    <li class="toctree-l2"><a class="reference internal" href="#1-ambil-programnya">1. Ambil programnya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#2-buat-bot">2. Buat bot</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#3-buat-proyek-servernya">3. Buat proyek servernya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#4-simpan-kunci-dan-token">4. Simpan kunci dan token</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#5-cari-nomor-kalian">5. Cari nomor kalian</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#6-buat-kartu">6. Buat kartu</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#7-terbitkan-servernya">7. Terbitkan servernya</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#8-isi-secretsh-dan-upload">8. Isi secrets.h dan upload</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#9-coba-dengan-ketikan">9. Coba dengan ketikan</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#10-kirim-voice-note">10. Kirim voice note</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#11-buat-jadwal-dengan-suara">11. Buat jadwal dengan suara</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#12-coba-di-tempat-berisik">12. Coba di tempat berisik</a>
+    </li>
+    <li class="toctree-l2"><a class="reference internal" href="#jalan-pintas-dari-episode-5">Jalan pintas dari episode 5</a>
+    </li>
+    </ul>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../cara-kerja/">Cara kerjanya</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-server/">Bedah kode server</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../kode-alat/">Bedah kode alat</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../tantangan/">Tantangan</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../masalah/">Kalau ada masalah</a>
+                </li>
+              </ul>
+              <ul>
+                <li class="toctree-l1"><a class="reference internal" href="../catatan/">Catatan</a>
+                </li>
+              </ul>
+      </div>
+    </div>
+    </nav>
+
+    <section data-toggle="wy-nav-shift" class="wy-nav-content-wrap">
+      <nav class="wy-nav-top" role="navigation" aria-label="Menu navigasi seluler">
+          <i data-toggle="wy-nav-top" class="fa fa-bars"></i>
+          <a href="..">Kipas yang Paham Voice Note</a>
+        
+      </nav>
+      <div class="wy-nav-content">
+        <div class="rst-content"><div role="navigation" aria-label="breadcrumbs navigation">
+  <ul class="wy-breadcrumbs">
+    <li><a href=".." class="icon icon-home" aria-label="Dokumen"></a></li>
+      <li class="breadcrumb-item active">Langkah demi langkah</li>
+    <li class="wy-breadcrumbs-aside">
+    </li>
+  </ul>
+  <hr/>
+</div>
+          <div role="main" class="document" itemscope="itemscope" itemtype="http://schema.org/Article">
+            <div class="section" itemprop="articleBody">
+              
+                <h1 id="langkah-demi-langkah">Langkah demi langkah</h1>
+<p>Kerjakan berurutan. Tiap langkah ada tanda berhasilnya, jadi kalau macet, kalian tahu macetnya di mana.</p>
+<p>Alat episode 5 sudah jalan? Langsung ke <a href="#jalan-pintas-dari-episode-5">jalan pintas</a>.</p>
+<table>
+<thead>
+<tr>
+<th>Langkah</th>
+<th>Hasilnya</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><a href="#1-ambil-programnya">1. Ambil programnya</a></td>
+<td>kodenya ada di laptop</td>
+</tr>
+<tr>
+<td><a href="#2-buat-bot">2. Buat bot</a></td>
+<td>alatnya punya kotak surat</td>
+</tr>
+<tr>
+<td><a href="#3-buat-proyek-servernya">3. Buat proyek servernya</a></td>
+<td>kodenya ada di Google</td>
+</tr>
+<tr>
+<td><a href="#4-simpan-kunci-dan-token">4. Simpan kunci dan token</a></td>
+<td>rahasianya di server</td>
+</tr>
+<tr>
+<td><a href="#5-cari-nomor-kalian">5. Cari nomor kalian</a></td>
+<td>cuma kalian yang dituruti</td>
+</tr>
+<tr>
+<td><a href="#6-buat-kartu">6. Buat kartu</a></td>
+<td>alatnya punya kartu</td>
+</tr>
+<tr>
+<td><a href="#7-terbitkan-servernya">7. Terbitkan servernya</a></td>
+<td>server punya alamat</td>
+</tr>
+<tr>
+<td><a href="#8-isi-secretsh-dan-upload">8. Isi secrets.h dan upload</a></td>
+<td>alat tahu ke mana bertanya</td>
+</tr>
+<tr>
+<td><a href="#9-coba-dengan-ketikan">9. Coba dengan ketikan</a></td>
+<td>jalan yang lama terbukti beres</td>
+</tr>
+<tr>
+<td><a href="#10-kirim-voice-note">10. Kirim voice note</a></td>
+<td><strong>klik! kipasnya nurut pada suara</strong></td>
+</tr>
+<tr>
+<td><a href="#11-buat-jadwal-dengan-suara">11. Buat jadwal dengan suara</a></td>
+<td>jadwalnya disetujui lewat tombol</td>
+</tr>
+<tr>
+<td><a href="#12-coba-di-tempat-berisik">12. Coba di tempat berisik</a></td>
+<td>kalian tahu batasnya</td>
+</tr>
+</tbody>
+</table>
+<h2 id="1-ambil-programnya">1. Ambil programnya</h2>
+<ol>
+<li>Di VS Code, tekan <code>Ctrl+Shift+P</code>, ketik <code>Git: Clone</code>, lalu tekan Enter.</li>
+<li>Tempel alamat ini, lalu tekan Enter: <code>https://github.com/hendrieepis/esp32-voice-note.git</code></li>
+<li>Pilih folder tempat menyimpannya, lalu klik <strong>Open</strong>.</li>
+</ol>
+<p><strong>Berhasil kalau</strong> di sisi kiri terlihat folder <code>include</code>, <code>server</code>, dan <code>src</code>.</p>
+<h2 id="2-buat-bot">2. Buat bot</h2>
+<p>Bot itu akun Telegram khusus untuk alat. Membuatnya cukup dengan mengobrol.</p>
+<ol>
+<li>Di Telegram, cari <strong>BotFather</strong> yang bercentang biru, lalu kirim <code>/newbot</code>.</li>
+<li>Kirim nama botnya, bebas. Misalnya <code>Kipas Kamar</code>.</li>
+<li>Kirim username-nya. Harus berakhiran <code>bot</code>, dan cuma boleh huruf, angka, dan garis bawah. Misalnya <code>nama_kalian_bot</code>.</li>
+<li>
+<p>BotFather membalas dengan token, bentuknya seperti ini:</p>
+<pre><code>Done! Congratulations on your new bot.
+Use this token to access the HTTP API:
+1234567890:HURUF-DAN-ANGKA-PANJANG
+</code></pre>
+</li>
+<li>
+<p>Buka bot kalian lewat link <code>t.me/...</code> di balasan itu, lalu tekan <strong>Start</strong>.</p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> obrolan dengan bot kalian terbuka. Botnya belum menjawab, dan itu wajar.</p>
+<p><strong>Ditolak "Sorry, this username is invalid"?</strong> Biasanya karena tanda hubung. <code>nama-kalian-bot</code> ditolak, <code>nama_kalian_bot</code> boleh.</p>
+<p><strong>Tokennya rahasia.</strong> Yang memegangnya bisa membaca pesan dan membalas atas nama bot kalian. Telanjur tersebar? Kirim <code>/revoke</code> ke BotFather, lalu pakai token yang baru.</p>
+<h2 id="3-buat-proyek-servernya">3. Buat proyek servernya</h2>
+<ol>
+<li>
+<p>Buka <a href="https://script.google.com/">script.google.com</a>, lalu klik <strong>New project</strong>.</p>
+<p><img alt="Tombol New project" src="../gambar/01-proyek-baru.png" /></p>
+</li>
+<li>
+<p>Klik "Untitled project" dan beri nama, misalnya <code>esp32-ai-telegram</code>.</p>
+</li>
+<li>
+<p>Hapus semua isi <code>Code.gs</code> sampai kosong.</p>
+<p><img alt="Code.gs yang sudah dikosongkan" src="../gambar/02-kosongkan.png" /></p>
+</li>
+<li>
+<p>Tempel semua isi <code>server/Kode.gs</code>, lalu tekan <code>Ctrl+S</code>.</p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> tulisan "Unsaved changes" hilang.</p>
+<h2 id="4-simpan-kunci-dan-token">4. Simpan kunci dan token</h2>
+<ol>
+<li>
+<p>Klik <strong>Project Settings</strong>, ikon gerigi di sisi kiri.</p>
+<p><img alt="Menu Project Settings" src="../gambar/03-project-settings.png" /></p>
+</li>
+<li>
+<p>Gulir ke paling bawah, sampai <strong>Script Properties</strong>, lalu klik <strong>Add script property</strong>.</p>
+</li>
+<li>
+<p>Isi dua baris. Nama di kolom <strong>Property</strong> harus persis, dan <strong>Value</strong> tanpa tanda kutip:</p>
+<table>
+<thead>
+<tr>
+<th>Property</th>
+<th>Value</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td><code>DEEPSEEK_API_KEY</code></td>
+<td>kunci DeepSeek</td>
+</tr>
+<tr>
+<td><code>TOKEN_BOT</code></td>
+<td>token dari BotFather</td>
+</tr>
+</tbody>
+</table>
+<p><img alt="Mengisi DEEPSEEK_API_KEY dan TOKEN_BOT, isinya ditutup" src="../gambar/04-rahasia.png" /></p>
+</li>
+<li>
+<p>Klik <strong>Save script properties</strong> (5).</p>
+</li>
+</ol>
+<p><strong>Kenapa tidak ditulis di kode?</strong> Kode sering disalin, dibagikan, atau masuk screenshot. Kalau terpisah, rahasianya tidak ikut.</p>
+<h2 id="5-cari-nomor-kalian">5. Cari nomor kalian</h2>
+<p>Siapa saja bisa mengirim pesan ke bot kalian. Jadi server perlu tahu nomor Telegram kalian, supaya yang lain diabaikan.</p>
+<ol>
+<li>
+<p>Klik ikon <code>&lt; &gt;</code> untuk kembali ke kode (1). Buka pilihan fungsi di sebelah <strong>Debug</strong>, lalu pilih <strong>lihatPengirim</strong> (2).</p>
+<p><img alt="Memilih lihatPengirim" src="../gambar/05-lihat-pengirim.png" /></p>
+</li>
+<li>
+<p>Klik <strong>Run</strong>.</p>
+<p><img alt="Tombol Run" src="../gambar/06-run.png" /></p>
+</li>
+<li>
+<p>Google meminta izin, jadi klik <strong>Review permissions</strong>, lalu pilih akun kalian.</p>
+<p><img alt="Tombol Review permissions" src="../gambar/07-review.png" /></p>
+</li>
+<li>
+<p>Muncul "Google hasn't verified this app"? Pastikan email yang tertulis email kalian sendiri. Klik <strong>Advanced</strong>, lalu <strong>Go to esp32-ai-telegram (unsafe)</strong>.</p>
+<p><img alt="Peringatan aplikasi belum diverifikasi, emailnya ditutup" src="../gambar/08-belum-diverifikasi.png" /></p>
+<p><strong>Kenapa muncul?</strong> Karena program ini belum didaftarkan ke Google. Aman, karena yang membuat kalian sendiri. Kalau emailnya milik orang lain, jangan dilanjutkan.</p>
+</li>
+<li>
+<p>Izin yang diminta cuma <strong>Connect to an external service</strong>, yaitu untuk menghubungi Telegram dan DeepSeek. Klik <strong>Continue</strong>.</p>
+<p><img alt="Izin Connect to an external service" src="../gambar/09-izin.png" /></p>
+</li>
+<li>
+<p>Sekarang kirim <code>halo</code> ke bot kalian. Fungsinya menunggu 20 detik. Terlewat? Klik <strong>Run</strong> lagi, lalu kirim lagi.</p>
+</li>
+<li>
+<p>Nomor kalian muncul di <strong>Execution log</strong>, setelah nama kalian. Salin angkanya.</p>
+<p><img alt="Nomor pengirim di Execution log, ditutup" src="../gambar/10-nomor.png" /></p>
+<p>Di log kalian ada dua baris tambahan di atasnya: nama bot, dan tulisan "Menunggu". Pastikan nama botnya benar.</p>
+</li>
+<li>
+<p>Kembali ke <strong>Project Settings</strong>, tambahkan satu baris lagi: <code>ID_PEMILIK</code>, isinya angka tadi. Klik <strong>Save script properties</strong>.</p>
+<p><img alt="Script Properties dengan ID_PEMILIK" src="../gambar/11-id-pemilik.png" /></p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> di Script Properties sekarang ada tiga baris.</p>
+<p><strong>Muncul <code>telegram 401</code>?</strong> Tokennya salah salin. Ambil lagi dari BotFather, lalu perbaiki <code>TOKEN_BOT</code>.</p>
+<h2 id="6-buat-kartu">6. Buat kartu</h2>
+<ol>
+<li>Kembali ke kode, pilih fungsi <strong>buatKartu</strong>, lalu klik <strong>Run</strong>.</li>
+<li>
+<p>Salin kode panjang setelah <code>Kartu untuk kamar-adit:</code>.</p>
+<p><img alt="Kartu di Execution log, nomornya ditutup" src="../gambar/12-kartu.png" /></p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> kartunya muncul di <strong>Execution log</strong>.</p>
+<p>Kartunya telanjur masuk screenshot? Jalankan <code>buatKartu</code> sekali lagi. Yang lama langsung tidak berlaku.</p>
+<h2 id="7-terbitkan-servernya">7. Terbitkan servernya</h2>
+<ol>
+<li>
+<p>Klik <strong>Deploy</strong>, lalu <strong>New deployment</strong>.</p>
+<p><img alt="Menu New deployment" src="../gambar/13-new-deployment.png" /></p>
+</li>
+<li>
+<p>Klik gerigi di sebelah <strong>Select type</strong> (1), pilih <strong>Web app</strong> (2).</p>
+</li>
+<li>
+<p><strong>Execute as</strong> diisi <strong>Me</strong> (3), dan <strong>Who has access</strong> diisi <strong>Anyone</strong> (4). Lalu klik <strong>Deploy</strong> (5).</p>
+<p><img alt="Pengaturan deployment, emailnya ditutup" src="../gambar/14-deploy.png" /></p>
+</li>
+<li>
+<p>Salin <strong>Web app URL</strong> yang berakhiran <code>/exec</code>, lalu klik <strong>Done</strong>.</p>
+<p><img alt="Web app URL, alamatnya ditutup" src="../gambar/15-alamat.png" /></p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> kalian punya alamat yang diawali <code>https://script.google.com/macros/s/</code>.</p>
+<p><strong>Kenapa Anyone?</strong> ESP32 tidak bisa login Google. Jadi siapa saja boleh mengetuk, tapi yang tidak punya kartu tidak dibukakan.</p>
+<p><strong>Mau membagikan screenshot?</strong> Tutup juga <strong>Deployment ID</strong>, bukan cuma URL-nya. Isinya sama dengan alamat server kalian.</p>
+<h2 id="8-isi-secretsh-dan-upload">8. Isi secrets.h dan upload</h2>
+<ol>
+<li>Di folder <code>include</code>, salin <code>secrets.example.h</code> menjadi <code>secrets.h</code>.</li>
+<li>
+<p>Isi kelimanya, tanda kutipnya jangan dihapus:</p>
+<pre><code>#define WIFI_NAMA "Wi-Fi rumah"
+#define WIFI_SANDI "password-nya"
+#define SERVER_URL "https://script.google.com/macros/s/.../exec"
+#define NAMA_ALAT "kamar-adit"
+#define KARTU "kode panjang dari langkah 6"
+</code></pre>
+</li>
+<li>
+<p>Simpan, sambungkan papannya, lalu <strong>Upload</strong> dari PlatformIO dan buka <strong>Monitor</strong>.</p>
+</li>
+<li>
+<p>Tidak tinggal di zona WIB? Sebelum upload, ubah satu baris di <code>src/main.cpp</code>:</p>
+<pre><code>const char ZONA[] = "WIB-7";  // WITA-8 atau WIT-9, sesuai tempat alatnya
+</code></pre>
+<p>Tandanya memang minus. Itu cara penulisan zona waktu di ESP32, bukan salah ketik.</p>
+</li>
+</ol>
+<p><strong>Berhasil kalau</strong> di monitor muncul <code>Wi-Fi tersambung. Kirim pesan ke bot kalian.</code></p>
+<p><code>NAMA_ALAT</code> di sini harus sama dengan yang di <code>Kode.gs</code>. Token bot dan nomor Telegram kalian <strong>tidak</strong> diisi di sini.</p>
+<h2 id="9-coba-dengan-ketikan">9. Coba dengan ketikan</h2>
+<p>Pastikan dulu jalan yang lama beres. Ketik ke bot:</p>
+<blockquote>
+<p>nyalain kipasnya</p>
+</blockquote>
+<p><strong>Berhasil kalau</strong> relay berbunyi klik dan botnya menjawab <code>Kipas nyala, sisa 60 menit.</code></p>
+<p><strong>Kenapa tidak langsung voice note?</strong> Kalau nanti suaranya gagal, kalian sudah tahu yang salah pasti bagian suara, bukan Wi-Fi, kartu, atau bot.</p>
+<h2 id="10-kirim-voice-note">10. Kirim voice note</h2>
+<ol>
+<li>Buka obrolan dengan bot kalian di HP. Kotak pesannya harus kosong, supaya tombol mikrofonnya muncul.</li>
+<li><strong>Tahan</strong> tombol mikrofon, ucapkan <code>matiin dong</code>, lalu lepas.</li>
+<li>Tunggu balasannya. Ada dua:</li>
+</ol>
+<blockquote>
+<p>Aku dengar: matiin dong.<br>
+Kipas mati.</p>
+</blockquote>
+<p><strong>Berhasil kalau</strong> baris pertama sama dengan yang kalian ucapkan, dan relay-nya berbunyi klik.</p>
+<p><strong>Yang muncul ikon kamera?</strong> Ketuk sekali, nanti berubah jadi mikrofon.</p>
+<p><strong>Tulisannya beda sedikit?</strong> Tidak apa-apa. Huruf besar, titik, atau "nggak" yang ditulis "enggak" tetap dipahami penerjemahnya.</p>
+<p>Coba juga bertanya:</p>
+<blockquote>
+<p>kipasnya masih nyala nggak?</p>
+</blockquote>
+<h2 id="11-buat-jadwal-dengan-suara">11. Buat jadwal dengan suara</h2>
+<p>Tahan mikrofonnya, lalu ucapkan dalam satu napas:</p>
+<blockquote>
+<p>tiap malam jam sepuluh nyalain, matiin pas subuh, tapi malam Minggu enggak usah</p>
+</blockquote>
+<p>Botnya mengulang apa yang didengar, lalu bertanya:</p>
+<blockquote>
+<p>Jadwalnya begini?<br>
+- Senin, Selasa, Rabu, Kamis, Jumat, Minggu: 22.00 sampai 04.30 besoknya<br>
+Balas ya atau tidak.</p>
+</blockquote>
+<p>Di bawah obrolan muncul dua tombol: <strong>ya</strong> dan <strong>tidak</strong>. Cocokkan harinya dulu, baru tekan.</p>
+<p><strong>Berhasil kalau</strong> tombolnya muncul, dan setelah ditekan botnya menjawab <code>Jadwal dipakai.</code> atau <code>Batal. Jadwal tidak diubah.</code></p>
+<p>Sekarang coba <strong>ucapkan</strong> "ya" lewat voice note. Botnya harus menjawab <code>Untuk setuju, ketik ya atau tekan tombolnya.</code> Itu disengaja, dan <a href="../cara-kerja/#kenapa-ya-tidak-boleh-diucapkan">alasannya di sini</a>.</p>
+<h2 id="12-coba-di-tempat-berisik">12. Coba di tempat berisik</h2>
+<ol>
+<li>Berdiri di dekat kipas yang sedang menyala, lalu kirim voice note <code>matiin dong</code>.</li>
+<li>Baca baris "Aku dengar". Masih benar?</li>
+<li>Kipasnya lebih kencang, atau HP-nya lebih jauh dari mulut. Coba lagi.</li>
+</ol>
+<p><strong>Berhasil kalau</strong> kalian sudah tahu seberapa berisik yang masih aman di kamar kalian.</p>
+<p><strong>Salah dengar?</strong> Ulangi dengan HP lebih dekat ke mulut, dan pakai kalimat yang lebih panjang. "Tolong matiin kipasnya" lebih mudah dikenali daripada "matiin".</p>
+<h2 id="jalan-pintas-dari-episode-5">Jalan pintas dari episode 5</h2>
+<p>Programnya di alat <strong>tidak berubah</strong>. Papannya tidak perlu disentuh, apalagi di-upload ulang.</p>
+<ol>
+<li>Buka <a href="https://github.com/hendrieepis/esp32-voice-note/blob/main/server/Kode.gs">isi Kode.gs yang baru</a>, lalu salin semuanya. Tombol salinnya ada di kanan atas kode.</li>
+<li>Buka proyek kalian di <a href="https://script.google.com/">script.google.com</a>, hapus isi <code>Code.gs</code>, tempel kode tadi, lalu tekan <code>Ctrl+S</code>.</li>
+<li><code>NAMA_ALAT</code> kalian bukan <code>kamar-adit</code>? Ganti lagi di baris paling atas.</li>
+<li>Klik <strong>Deploy</strong>, <strong>Manage deployments</strong>, lalu ikon pensil. Di <strong>Version</strong> pilih <strong>New version</strong>, lalu klik <strong>Deploy</strong>.</li>
+</ol>
+<p><strong>Jangan memakai New deployment.</strong> Alamatnya jadi baru, sedangkan alat kalian masih mengetuk alamat yang lama.</p>
+<p>Kunci DeepSeek, token, nomor, dan kartunya tetap yang lama. Lanjutkan ke <a href="#9-coba-dengan-ketikan">langkah 9</a>.</p>
+<p><a class="tombol" href="../cara-kerja/">Lihat cara kerjanya</a></p>
+              
+            </div>
+          </div><footer>
+    <div class="rst-footer-buttons" role="navigation" aria-label="Navigasi Footer">
+        <a href="../persiapan/" class="btn btn-neutral float-left" title="Yang disiapkan"><span class="icon icon-circle-arrow-left"></span> Sebelumnya</a>
+        <a href="../cara-kerja/" class="btn btn-neutral float-right" title="Cara kerjanya">Selanjutnya <span class="icon icon-circle-arrow-right"></span></a>
+    </div>
+
+  <hr/>
+
+  <div role="contentinfo">
+    <!-- Copyright etc -->
+  </div>
+
+  Dibangun dengan <a href="https://www.mkdocs.org/">MkDocs</a> menggunakan <a href="https://github.com/readthedocs/sphinx_rtd_theme">theme</a> yang disediakan oleh <a href="https://readthedocs.org">Read the Docs</a>.
+</footer>
+          
+        </div>
+      </div>
+
+    </section>
+
+  </div>
+
+  <div class="rst-versions" role="note" aria-label="Versi">
+  <span class="rst-current-version" data-toggle="rst-current-version">
+    
+        <span>
+          <a href="https://github.com/hendrieepis/esp32-voice-note" class="fa fa-github" style="color: #fcfcfc"> GitHub</a>
+        </span>
+    
+    
+      <span><a href="../persiapan/" style="color: #fcfcfc">&laquo; Sebelumnya</a></span>
+    
+    
+      <span><a href="../cara-kerja/" style="color: #fcfcfc">Selanjutnya &raquo;</a></span>
+    
+  </span>
+</div>
+    <script src="../js/jquery-3.6.0.min.js"></script>
+    <script>var base_url = "..";</script>
+    <script src="../js/theme_extra.js"></script>
+    <script src="../js/theme.js"></script>
+      <script src="../search/main.js"></script>
+    <script>
+        jQuery(function () {
+            SphinxRtdTheme.Navigation.enable(true);
+        });
+    </script>
+
+</body>
+</html>
